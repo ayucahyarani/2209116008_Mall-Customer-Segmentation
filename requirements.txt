@@ -3,6 +3,6 @@ pandas
 numpy==2.2.6
 matplotlib
 seaborn
-plotly.express
+plotly
 scikit-learn==1.6.1
 joblib==1.6.0
