@@ -53,25 +53,6 @@ Dashboard menampilkan empat pilar visualisasi:
 Dashboard juga menyediakan fitur untuk mencoba
 prediksi cluster pelanggan baru.
 
-## Teknologi
-
-- Python
-- Pandas
-- Scikit-learn
-- Plotly
-- Streamlit
-- Joblib
-
-## Cara Menjalankan
-
-Instal library:
-
-pip install -r requirements.txt
-
-Jalankan aplikasi:
-
-streamlit run app.py
-
 ## Batasan Analisis
 
 Spending Score merupakan skor yang tersedia dalam dataset,
